@@ -1,0 +1,17 @@
+<resources>
+    <string name="app_name">LocDVD</string>
+
+    <string name="txtBtnPolicier">Policier</string>
+    <string name="txtBtnFiction">Fiction</string>
+    <string name="txtBtnDocu">Documentaire</string>
+    <string name="txtBtnSerie">Série</string>
+
+    <string name="txtMenuRecherche">Rechercher un film</string>
+    <string name="txtMenuReserver">Réserver un film</string>
+    <string name="txtMenuMagasins">Magasins</string>
+    <string name="txtMenuPresentation">Présentation</string>
+
+    <string name="txtMenuContact">Contact</string>
+    <string name="txtMenuEquipe">equipe</string>
+    <string name="txtMenuCroissance">Croissance</string>
+</resources>
